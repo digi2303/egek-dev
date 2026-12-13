@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ege Kahveci — egek.dev</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #131822;
+      --border: #1f2736;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      display: flex;
+      justify-content: center;
+      padding: 64px 20px;
+    }
+    main { max-width: 680px; width: 100%; }
+    header { margin-bottom: 40px; }
+    .badge {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85rem;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 2.1rem; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .bio { color: var(--muted); font-size: 1.05rem; margin-bottom: 22px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .links a {
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+    .links a:hover { border-color: var(--accent); transform: translateY(-1px); }
+    h2 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .grid { display: grid; gap: 14px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      transition: border-color 0.15s;
+    }
+    .card:hover { border-color: var(--accent); }
+    .card-title { font-weight: 600; font-size: 1.05rem; margin-bottom: 4px; }
+    .card-desc { color: var(--muted); font-size: 0.92rem; }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">egek.dev</span>
+      <h1>Ege Kahveci</h1>
+      <p class="bio">
+        Yazılım geliştirici &amp; mod yapımcısı. Oyun modları, geliştirici araçları ve açık kaynak kütüphaneler üzerine çalışıyorum.
+      </p>
+      <div class="links">
+        <a href="https://github.com/digi2303" target="_blank" rel="noopener">GitHub (@digi2303)</a>
+        <a href="https://maven.egek.dev" target="_blank" rel="noopener">Maven Deposu</a>
+        <a href="mailto:egekahveci@egek.dev">egekahveci@egek.dev</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Projeler &amp; Altyapı</h2>
+      <div class="grid">
+        <a class="card" href="https://github.com/digi2303/neobridge" target="_blank" rel="noopener">
+          <div class="card-title">NeoBridge</div>
+          <div class="card-desc">Çoklu mod yükleyici uyumluluğu ve kütüphane portlama aracı.</div>
+        </a>
+        <a class="card" href="https://maven.egek.dev" target="_blank" rel="noopener">
+          <div class="card-title">maven.egek.dev</div>
+          <div class="card-desc">Açık kaynak kütüphaneler ve derlenmiş paketler için kişisel Maven deposu.</div>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Ege Kahveci · egek.dev
+    </footer>
+  </main>
+</body>
+</html>
